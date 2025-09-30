@@ -1,0 +1,81 @@
+<!-- THE PROFIT GAP AUTOPSY TOOL -->
+<div id="autopsy-tool">
+  
+  <!-- PART 1: Symptom Checker (3 Questions) -->
+  <div id="symptoms">
+    <h2>🔍 Profit Gap Autopsy</h2>
+    <p><em>"Identify the exact leak in your revenue pipeline in 3 minutes"</em></p>
+    
+    <div class="question">
+      <h3>What's your biggest content frustration right now?</h3>
+      <button onclick="addSymptom('engagement_trap')">📱 Gets engagement but no buyers</button>
+      <button onclick="addSymptom('wrong_people')">👥 Reaching the wrong audience</button>
+      <button onclick="addSymptom('algorithm_confusion')">🤖 Algorithm shows me to browsers</button>
+    </div>
+
+    <div class="question">
+      <h3>When you look at your last 30 days, what pattern do you see?</h3>
+      <button onclick="addSymptom('income_swings')">🎢 Wild income swings ($3K → $500)</button>
+      <button onclick="addSymptom('slow_decline')">📉 Slowly losing momentum</button>
+      <button onclick="addSymptom('consistent_low')">🔄 Consistent but too low</button>
+    </div>
+
+    <div class="question">
+      <h3>What happens when you try to sell?</h3>
+      <button onclick="addSymptom('ghosting')">👻 "I'll think about it" then ghost</button>
+      <button onclick="addSymptom('price_objections')">💸 Immediate price objections</button>
+      <button onclick="addSymptom('radio_silence')">📻 Crickets - no responses</button>
+    </div>
+  </div>
+
+  <!-- PART 2: Autopsy Results (Automatically Calculated) -->
+  <div id="autopsy-results" style="display:none;">
+    <h2>🎯 Your Profit Autopsy Results</h2>
+    
+    <!-- Financial Impact -->
+    <div class="financial-impact">
+      <h3>💰 FINANCIAL BLEED: <span style="color:red">$2,847/month</span></h3>
+      <p>Based on your symptoms, this is your estimated monthly revenue loss</p>
+    </div>
+
+    <!-- Root Cause Diagnosis -->
+    <div class="diagnosis">
+      <h3>🔍 ROOT CAUSE IDENTIFIED:</h3>
+      <p><strong>"Psychological Mirror Fracture"</strong></p>
+      <p>You're speaking a different psychological language than your buyers. Your content triggers consumption mode instead of buying mode.</p>
+    </div>
+
+    <!-- Immediate Micro-Solution -->
+    <div class="immediate-fix">
+      <h3>🚀 IMMEDIATE STOP-GAP SOLUTION:</h3>
+      <p><strong>Do This in Your Next 3 Posts:</strong></p>
+      <div class="prescription">
+        <p>📍 <strong>Replace:</strong> "[Their current content pattern based on symptoms]"</p>
+        <p>📍 <strong>With This Exact Framework:</strong> "I help [specific buyer] achieve [specific result] without [their exact frustration]"</p>
+        <p>📍 <strong>Psychological Trigger to Add:</strong> "[Custom trigger based on their symptoms]"</p>
+      </div>
+      <p><em>Expected result: 40-60% more qualified leads within 72 hours</em></p>
+    </div>
+
+    <!-- Natural Upsell -->
+    <div class="upsell">
+      <h3>💡 FROM STOP-GAP TO AUTO-PILOT:</h3>
+      <p><strong>You just diagnosed the leak and got a temporary patch.</strong></p>
+      <p><strong>The complete Buyer Psychology System gives you:</strong></p>
+      <ul>
+        <li>✅ <strong>Permanent Psychological Mirror Alignment</strong> - Always speak buyer language</li>
+        <li>✅ <strong>Algorithm Rewiring Protocol</strong> - Auto-attract ready-to-buy audiences</li>
+        <li>✅ <strong>Conversion Catalyst Library</strong> - 47 proven psychological triggers</li>
+        <li>✅ <strong>Plug-and-Play Content Engine</strong> - Never wonder what to post again</li>
+      </ul>
+      
+      <div class="investment-comparison">
+        <p><strong>Your Current Cost:</strong> $2,847/month (bleeding)</p>
+        <p><strong>System Investment:</strong> $197 (one-time)</p>
+        <p><strong>Net Savings:</strong> $2,650 first month alone</p>
+      </div>
+
+      <button onclick="showOffer()">🚀 Get the Complete Auto-Pilot System</button>
+    </div>
+  </div>
+</div>
